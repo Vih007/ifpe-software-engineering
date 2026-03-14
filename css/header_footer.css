@@ -1,0 +1,127 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eafaf1;
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #222;
+}
+
+.acessibilidade {
+    background-color: #2fa866;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    font-size: 0.9em;
+}
+
+.acessibilidade a {
+    color: white;
+    text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.acessibilidade a:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.acessibilidade a sup {
+    background-color: #555;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 8px;
+    font-size: 0.75em;
+    margin-left: 4px;
+    vertical-align: middle;
+    position: relative;
+    top: -1px;
+}
+
+header {
+    background: linear-gradient(to bottom, #2fa866, #1a500cf1);
+    text-align: center;
+    padding: 5px 10px;;
+}
+
+header h1 {
+    color: white;
+    font-size: 2.2em;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header > p{
+    font-family: 'Inter', sans-serif;
+    font-size: 1em;
+    color: white;
+    max-width: 800px;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin: auto;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.245);
+}
+
+.menu {
+    background-color: #1a500cf1;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+    box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.299);
+}
+
+.menu a {
+    color: #fff;
+    background-color: #2e7d32;
+    padding: 7px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: #388e3c;
+}
+
+footer {
+    background-color: #14420af3; 
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 10px;
+    font-size: 0.95em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.2);
+    border-top: 2px solid #0f3a08;
+}
+
+footer a {
+    color: 	#4DA6FF;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #d1ffd1;
+    text-decoration: underline;
+}
+
+
+
+
+

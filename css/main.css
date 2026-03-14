@@ -1,0 +1,157 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+main{
+    min-width: 300px;
+    max-width: 1000px;
+    margin: auto;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.473);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+main h1{
+    color: #000000;
+    font-family: 'Bebas Neue', cursive;
+    font-weight: normal;
+    font-size: 1.8em;
+}
+
+main h2{
+    font-family: 'Bebas Neue', cursive;
+    color: #000000;
+    font-size: 1.5em;
+    font-weight: normal;
+    background-image: linear-gradient(to right, #4ad3277e, transparent);
+    text-indent: 8px;
+}
+
+main h3{
+    font-family: 'Lato', sans-serif;
+    color: #000000;
+    font-size: 1.5em;
+    font-weight: normal;
+    text-indent: 8px;
+}
+
+main p{
+    margin: 15px 0px;
+    text-align: justify;
+    text-indent: 30px;
+    font-size: 1em;
+    line-height: 1.6em;
+}
+
+article > ul{
+    list-style-position: inside;
+    padding-left: 1.2em;
+    text-align: justify;
+    font-size: 1em;
+    line-height: 1.6em;
+    margin: 10px;
+}
+
+article > ul li{
+    text-indent: -1.2em;
+    padding-left: 1.2em;
+}
+
+.tabela-atividades {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 90%;
+    font-family: sans-serif;
+  }
+  
+  .tabela-atividades th,
+  .tabela-atividades td {
+    border: 1px solid #aaa;
+    padding: 8px;
+    text-align: left;
+  }
+  
+  .tabela-atividades thead {
+    background-color: #9dffa9;
+  }
+  
+  .ementa {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 10px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+  }
+  
+  .ementa h1, .ementa h2 {
+    color: black;
+    margin-bottom: 10px;
+  }
+  
+  .ementa h1 {
+    font-size: 2em;
+    border-bottom: 2px solid #1c5e0a;
+    padding-bottom: 5px;
+  }
+  
+  .ementa h2 {
+    font-size: 1.5em;
+    margin-top: 20px;
+  }
+  
+  .ementa p {
+    margin: 15px 0px 20px 0px;
+    text-align: justify;
+    font-size: 1em;
+    line-height: 1.6em;
+    text-indent: 0;
+    background-color: #f1fdf5;
+    padding: 10px;
+    border-left: 4px solid #1a500c99;
+    border-radius: 4px;
+  }
+  
+  .indentacao {
+    text-indent: 0px;
+  }
+
+  figure {
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+    background-color: #f8f8f8;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  figcaption {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 10px;
+  }
+  
+  img {
+    width: 80%;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+ 
+  
+  
